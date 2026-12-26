@@ -41,6 +41,6 @@ jobs:
  
       - name: Deploy to Lambda 
         run: | 
-          aws lambda update-function-code \\ 
-            --function-name Addition-Function \\ 
+          aws lambda update-function-code \
+            --function-name Addition-Function \
             --zip-file fileb://addition.zip 
